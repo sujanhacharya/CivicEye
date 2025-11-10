@@ -1,16 +1,13 @@
-# TODO: Fix Login Data Storage in MongoDB Compass
+    # TODO: Implement Real Issues Display in Latest Reported Issues
 
-## Approved Plan
-- Update frontend axios instance to point to real backend URL (http://localhost:5000)
-- Modify Login.jsx to make actual API call to /api/auth/login instead of simulation
-- Modify Register.jsx to make actual API call to /api/auth/register
-- Ensure backend is running with correct MONGO_URI in .env
-- Test by registering a user and verifying in MongoDB Compass
+## Backend Changes
+- [x] Add 'category' field to issue.model.js
+- [x] Update issueController.js createIssue to save category from req.body
 
-## Steps
-- [x] Update civiceye-frontend/src/api/axiosInstance.js to use http://localhost:5000 as baseURL
-- [x] Edit civiceye-frontend/src/pages/Login.jsx to replace simulation with real API call using axiosInstance
-- [x] Edit civiceye-frontend/src/pages/Register.jsx to replace simulation with real API call using axiosInstance
-- [x] Run backend server (cd civic-eye-backend && node server.js)
-- [x] Run frontend server (cd civiceye-frontend && npm run dev)
-- [ ] Test registration and login, check MongoDB Compass for user data
+## Frontend Changes
+- [x] Modify Home.jsx to fetch issues from API instead of mock data
+
+## Testing
+- [ ] Run backend server to test model changes
+- [ ] Submit a test report with image and category
+- [ ] Verify Home page displays real issues with images

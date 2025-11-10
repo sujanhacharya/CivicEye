@@ -8,6 +8,9 @@ exports.registerUser = async (req, res) => {
   try {
     const { username, email, password } = req.body;
 
+    const usernameExists = await User.findOne({ username });
+    if (usernameExists) return res.status(400).json({ message: 'Username already exists' });
+
     const userExists = await User.findOne({ email });
     if (userExists) return res.status(400).json({ message: 'User already exists' });
 
@@ -19,7 +22,7 @@ exports.registerUser = async (req, res) => {
       token: generateToken(user._id)
     });
   } catch (err) {
-    res.status(500).json({ message: err.message });
+    res.status(500).json({ message: 'Registration failed. Please try again.' });
   }
 };
 

@@ -7,6 +7,7 @@ exports.createIssue = async (req, res) => {
     const issue = await Issue.create({
       title: req.body.title,
       description: req.body.description,
+      category: req.body.category,
       imageUrl: result.secure_url,
       location: req.body.location,
       createdBy: req.user._id
