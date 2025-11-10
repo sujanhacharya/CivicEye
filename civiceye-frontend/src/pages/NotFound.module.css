@@ -1,0 +1,32 @@
+.notFoundPage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 20px;
+  min-height: calc(100vh - 200px);
+}
+
+.container {
+  /* No styles needed, just for structure */
+}
+
+.title {
+  font-size: 8rem;
+  font-weight: 700;
+  color: #0d6efd;
+  line-height: 1;
+}
+
+.subtitle {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.message {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 30px;
+}

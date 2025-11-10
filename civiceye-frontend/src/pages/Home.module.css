@@ -1,0 +1,49 @@
+.heroSection {
+  background-color: #0d6efd;
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.heroTitle {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.heroSubtitle {
+  font-size: 1.25rem;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.heroButton {
+  background-color: #fff;
+  color: #0d6efd;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 15px 30px;
+}
+
+.heroButton:hover {
+  background-color: #f0f0f0;
+  color: #0b5ed7;
+}
+
+.latestIssues {
+  padding: 50px 0;
+}
+
+.sectionTitle {
+  font-size: 2.2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.issuesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}

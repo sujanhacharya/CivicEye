@@ -1,0 +1,84 @@
+.loginPage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 160px); /* Full height minus approx nav/footer */
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.loginContainer {
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+.appName {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0d6efd;
+  margin-bottom: 10px;
+}
+
+.slogan {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.loginForm {
+  text-align: left;
+}
+
+.loginButton {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.googleButton {
+  background-color: #4285F4;
+}
+.googleButton:hover {
+  background-color: #357ae8;
+}
+
+.divider {
+  margin: 25px 0;
+  color: #aaa;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.divider::before,
+.divider::after {
+  content: '';
+  height: 1px;
+  width: 40%;
+  background-color: #ddd;
+}
+.divider::before {
+  margin-right: 10px;
+}
+.divider::after {
+  margin-left: 10px;
+}
+
+.signupLink {
+  margin-top: 25px;
+  color: #555;
+}
+
+.signupLink a {
+  font-weight: 600;
+}
+
+.loginFooter {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #888;
+}
